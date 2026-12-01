@@ -779,8 +779,11 @@ html.case-lock,html.case-lock body{overflow:hidden}
 .cta .cal-frame .cal-load{color:#67616D}
 .cta .cal-copy a{color:#FFC21A}
 .cta .copy{border-color:rgba(255,255,255,.4)!important}
+.oneoff-link{display:inline-flex;align-items:center;gap:8px;justify-self:start;width:max-content;max-width:100%;font-size:15px;font-weight:600;color:var(--gold-t);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px;margin-top:-6px}
+.oneoff-link svg{flex:none;transition:transform .4s var(--ease)}
+.oneoff-link:hover svg{transform:translateX(4px)}
 /* one-off projects band (in pricing) */
-.oneoff{--bone:#FFFFFF;--bone-2:rgba(255,255,255,.84);--bone-3:rgba(255,255,255,.72);--line:rgba(255,255,255,.14);--line-2:rgba(255,255,255,.3);
+.oneoff{scroll-margin-top:24px;--bone:#FFFFFF;--bone-2:rgba(255,255,255,.84);--bone-3:rgba(255,255,255,.72);--line:rgba(255,255,255,.14);--line-2:rgba(255,255,255,.3);
   position:relative;overflow:hidden;margin-top:clamp(28px,3.4vw,48px);border-radius:clamp(20px,2.4vw,32px);background:radial-gradient(60% 90% at 100% 0%,rgba(47,43,255,.55),transparent 70%),#0B0A0F;color:#fff;
   padding:clamp(28px,4vw,56px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:start}
 .oneoff .eyebrow{color:var(--bone-3)}
@@ -897,6 +900,7 @@ footer{border-top:1px solid var(--line);padding-top:clamp(40px,5vw,72px);overflo
             <a class="btn" href="#pricing" data-mag><span class="lbl"><span>See membership plans</span><span>See membership plans</span></span><span class="ar"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M1 6h10M7 2l4 4-4 4" stroke="currentColor" stroke-width="1.6"/></svg></span></a>
             <a class="btn ghost" href="#book" data-mag><span class="lbl"><span>Book a quick call</span><span>Book a quick call</span></span></a>
           </div>
+          <a class="oneoff-link" href="#one-off" data-hero>Just need one project? No subscription needed<svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M1 6h10M7 2l4 4-4 4" stroke="currentColor" stroke-width="1.6"/></svg></a>
           <div class="ticks" data-hero><span>Most work back in 2 days</span><span>Ask for as much as you want</span><span>Every file is yours</span></div>
         </div>
       </div>
