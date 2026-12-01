@@ -779,6 +779,25 @@ html.case-lock,html.case-lock body{overflow:hidden}
 .cta .cal-frame .cal-load{color:#67616D}
 .cta .cal-copy a{color:#FFC21A}
 .cta .copy{border-color:rgba(255,255,255,.4)!important}
+/* one-off projects band (in pricing) */
+.oneoff{--bone:#FFFFFF;--bone-2:rgba(255,255,255,.84);--bone-3:rgba(255,255,255,.72);--line:rgba(255,255,255,.14);--line-2:rgba(255,255,255,.3);
+  position:relative;overflow:hidden;margin-top:clamp(28px,3.4vw,48px);border-radius:clamp(20px,2.4vw,32px);background:radial-gradient(60% 90% at 100% 0%,rgba(47,43,255,.55),transparent 70%),#0B0A0F;color:#fff;
+  padding:clamp(28px,4vw,56px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:start}
+.oneoff .eyebrow{color:var(--bone-3)}
+.oo-copy{display:grid;gap:18px;justify-items:start}
+.oo-h{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(40px,4.4vw,68px);line-height:.88}
+.oo-h .it{color:#FFC21A;font-size:1.05em}
+.oo-copy p{color:var(--bone-2);font-size:clamp(16px,1.2vw,18px);line-height:1.6;max-width:440px}
+.oo-ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.oo-ctas .btn.ghost{color:#fff}
+.oo-ctas .btn.ghost:hover{color:#0B0A0F}
+.oo-list{display:grid;gap:16px}
+.oo-list ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px}
+.oo-list li{display:flex;gap:10px;align-items:flex-start;font-size:clamp(15px,1.15vw,17px);line-height:1.35;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.oo-list li svg{flex:none;margin-top:3px;color:#FFC21A}
+.oo-note{font-size:14px;color:var(--bone-3)}
+@media (max-width:860px){.oneoff{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:420px){.oo-list ul{grid-template-columns:minmax(0,1fr)}}
 /* inline Calendly scheduler */
 .cal{margin-top:clamp(40px,5vw,72px);display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(24px,4vw,64px);align-items:start;padding-top:clamp(32px,4vw,56px);border-top:1px solid var(--line)}
 .cal-copy{display:grid;gap:14px;position:sticky;top:96px}
@@ -1174,6 +1193,22 @@ footer{border-top:1px solid var(--line);padding-top:clamp(40px,5vw,72px);overflo
       <div class="guar">
         <div data-reveal><span class="gi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="6" y="5" width="3.5" height="14" rx="1"/><rect x="14.5" y="5" width="3.5" height="14" rx="1"/></svg></span><div><b>Pause anytime</b><p>Unused days roll over. Pick up right where you left off when business picks up.</p></div></div>
         <div data-reveal><span class="gi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><div><b>First-week guarantee</b><p>Not the right fit after your first week? Get 75% of your payment back.</p></div></div>
+      </div>
+      <div class="oneoff" id="one-off" data-reveal>
+        <div class="oo-copy">
+          <span class="eyebrow">Not ready for a membership?</span>
+          <h3 class="oo-h">Just need <span class="it">one thing?</span></h3>
+          <p>No subscription and nothing to cancel. Tell me what you need, and I'll quote a fixed price for that one project before any work starts.</p>
+          <div class="oo-ctas">
+            <a class="btn" href="#book"><span class="lbl"><span>Talk about your project</span><span>Talk about your project</span></span><span class="ar"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M1 6h10M7 2l4 4-4 4" stroke="currentColor" stroke-width="1.6"/></svg></span></a>
+            <a class="btn ghost" href="mailto:josetogbe@gmail.com?subject=One-off%20project"><span class="lbl"><span>Email me instead</span><span>Email me instead</span></span></a>
+          </div>
+        </div>
+        <div class="oo-list">
+          <span class="eyebrow">Popular one-off projects</span>
+          <ul><li><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7.5l3 3 7-7" stroke="currentColor" stroke-width="1.8"/></svg>Logo &amp; brand kit</li><li><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7.5l3 3 7-7" stroke="currentColor" stroke-width="1.8"/></svg>Landing page</li><li><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7.5l3 3 7-7" stroke="currentColor" stroke-width="1.8"/></svg>Website redesign</li><li><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7.5l3 3 7-7" stroke="currentColor" stroke-width="1.8"/></svg>Pitch deck</li><li><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7.5l3 3 7-7" stroke="currentColor" stroke-width="1.8"/></svg>Social media pack</li><li><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7.5l3 3 7-7" stroke="currentColor" stroke-width="1.8"/></svg>Flyers, menus &amp; signage</li><li><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7.5l3 3 7-7" stroke="currentColor" stroke-width="1.8"/></svg>Packaging &amp; labels</li><li><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7.5l3 3 7-7" stroke="currentColor" stroke-width="1.8"/></svg>App screens or prototype</li><li><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7.5l3 3 7-7" stroke="currentColor" stroke-width="1.8"/></svg>AI booking or DM agent</li><li><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7.5l3 3 7-7" stroke="currentColor" stroke-width="1.8"/></svg>Merch &amp; apparel</li></ul>
+          <p class="oo-note">Doing more than one? A membership usually works out cheaper.</p>
+        </div>
       </div>
     </div>
   </section>
